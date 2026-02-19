@@ -1,1 +1,9 @@
-A simple hellow world to see if this works
+# claudecode
+
+A simple Python hello world project.
+
+## Usage
+
+```bash
+python3 main.py
+```
